@@ -1,0 +1,758 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <link rel="icon" type="image/png" href="logo-sil-cabos-brasil.png">
+  <title>SIL Cabos Brasil — Fábrica Cabos Escritório SIL LTDA</title>
+  <style>
+    :root{--ink:#17251f;--muted:#758179;--green:#176a4a;--lime:#d5f35c;--paper:#f6f7f4;--line:#e5e9e4;--white:#fff;--orange:#ff8b52;--shadow:0 16px 40px #18261c0c}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.topline{background:#143e2e;color:#eaf4ed;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.04em}.topline b{color:var(--lime)}header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}.head{max-width:1280px;margin:auto;padding:19px 30px;display:flex;align-items:center;gap:28px}.logo{display:flex;align-items:center;gap:9px;font-weight:850;font-size:21px;letter-spacing:-.06em;white-space:nowrap}.logo-mark{width:33px;height:33px;border-radius:11px;background:var(--green);color:var(--lime);display:grid;place-items:center;font-size:19px}.logo span:last-child{color:var(--green)}.search{height:45px;border:1px solid var(--line);border-radius:12px;background:#f8faf7;display:flex;align-items:center;padding:0 14px;gap:10px;flex:1;color:var(--muted)}.search input{outline:0;border:0;background:transparent;width:100%;color:var(--ink);font-size:14px}.head-actions{display:flex;align-items:center;gap:10px}.delivery{font-size:11px;color:var(--muted);line-height:1.3}.delivery strong{display:block;color:var(--ink);font-size:12px}.cart-btn{border:0;border-radius:12px;background:var(--green);color:white;padding:12px 15px;font-weight:700;display:flex;gap:9px;align-items:center}.count{background:var(--lime);color:var(--ink);border-radius:50%;width:20px;height:20px;display:grid;place-items:center;font-size:11px}.nav{max-width:1280px;margin:auto;padding:0 30px;display:flex;gap:28px;height:43px;align-items:center;font-size:12px;color:#607067}.nav a:first-child{color:var(--green);font-weight:750}.wrap{max-width:1280px;margin:auto;padding:25px 30px 60px}.crumb{font-size:11px;color:#87928b;display:flex;gap:9px;align-items:center;margin:6px 0 23px}.crumb b{color:var(--ink);font-weight:550}.hero{border-radius:20px;background:#164c36;min-height:230px;padding:35px 42px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;position:relative;color:white}.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff24;border-radius:50%;right:120px;top:-168px;box-shadow:0 0 0 36px #ffffff08,0 0 0 72px #ffffff06}.hero-copy{position:relative;z-index:1}.eyebrow{color:var(--lime);font-size:10px;text-transform:uppercase;font-weight:800;letter-spacing:.16em}.hero h1{font-size:36px;line-height:1.1;letter-spacing:-.055em;margin:13px 0 10px;max-width:540px}.hero p{color:#d1e3d8;font-size:13px;margin:0;max-width:460px;line-height:1.65}.hero-tag{position:relative;z-index:2;display:flex;gap:10px;align-items:center;background:#ffffff12;border:1px solid #ffffff26;padding:13px 16px;border-radius:14px;font-size:12px}.hero-tag i{width:9px;height:9px;background:var(--lime);border-radius:50%;box-shadow:0 0 15px var(--lime)}.catalog-head{display:flex;justify-content:space-between;align-items:end;margin:32px 0 18px}.catalog-head h2{font-size:21px;letter-spacing:-.04em;margin:0 0 5px}.catalog-head p{font-size:12px;color:var(--muted);margin:0}.catalog-head p b{color:var(--ink)}.sort{border:1px solid var(--line);border-radius:10px;background:#fff;padding:11px 13px;color:var(--ink);font-size:12px}.content{display:grid;grid-template-columns:205px 1fr;gap:23px}.filters{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;height:max-content}.filter-title{font-weight:800;font-size:13px;display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.clear{color:var(--green);font-size:10px;border:0;background:none;font-weight:700}.filter-group{padding:15px 0;border-top:1px solid var(--line)}.filter-group h3{font-size:11px;margin:0 0 12px}.check{display:flex;align-items:center;gap:9px;color:#627067;font-size:11px;margin:11px 0;cursor:pointer}.check input{accent-color:var(--green)}.filter-note{border-radius:10px;background:#f2f8eb;padding:12px;font-size:10px;line-height:1.55;color:#49624f;margin-top:12px}.toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:#fff;color:#647168;border-radius:20px;padding:8px 12px;font-size:10px}.chip.active{background:var(--green);color:#fff;border-color:var(--green)}.view-info{font-size:10px;color:var(--muted);white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .2s,box-shadow .2s;position:relative}.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.product-img{height:175px;background:#f5f7f3;position:relative;display:grid;place-items:center;overflow:hidden}.product-img img{width:90%;height:90%;object-fit:contain;mix-blend-mode:multiply;transition:transform .3s}.card:hover .product-img img{transform:scale(1.06)}.badge{position:absolute;top:11px;left:11px;border-radius:20px;background:#e9f5d2;color:#456327;font-size:9px;font-weight:800;padding:6px 8px}.fav{position:absolute;top:9px;right:10px;border:0;background:#ffffffd9;color:#849087;border-radius:50%;width:28px;height:28px;font-size:16px}.product-body{padding:13px 13px 14px}.brand{font-size:9px;text-transform:uppercase;color:var(--green);font-weight:850;letter-spacing:.09em}.product-body h3{font-size:12px;line-height:1.45;min-height:35px;margin:6px 0 10px;font-weight:700}.specs{display:flex;gap:5px;flex-wrap:wrap}.spec{background:#f5f7f4;color:#68746c;border-radius:5px;padding:5px 7px;font-size:9px}.price-row{margin-top:12px;display:flex;justify-content:space-between;align-items:end;gap:6px}.price{font-size:17px;font-weight:850;letter-spacing:-.04em}.price small{font-size:9px;color:var(--muted);font-weight:500;letter-spacing:0}.add{border:0;background:var(--green);color:#fff;border-radius:8px;padding:9px 10px;font-size:10px;font-weight:750}.empty{grid-column:1/-1;border:1px dashed #ccd4cc;border-radius:14px;background:white;padding:50px;text-align:center;color:var(--muted);font-size:13px}.footer{background:#173b2d;color:#d7e5dc;padding:28px 30px}.footer-inner{max-width:1220px;margin:auto;display:flex;justify-content:space-between;gap:20px;font-size:11px}.footer strong{color:white}.modal-back{position:fixed;inset:0;background:#10221977;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.modal-back.open{display:flex}.modal{max-width:670px;width:100%;background:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;position:relative}.modal-img{background:#f4f6f2;display:grid;place-items:center;min-height:330px}.modal-img img{width:90%;height:90%;object-fit:contain;mix-blend-mode:multiply}.modal-copy{padding:35px 26px}.modal-copy h2{font-size:21px;line-height:1.3;letter-spacing:-.04em;margin:8px 0}.modal-copy p{color:#6c7870;font-size:12px;line-height:1.65}.modal-specs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}.modal-specs div{background:#f6f8f5;padding:9px;border-radius:8px;font-size:10px;color:#68746c}.modal-specs b{display:block;color:var(--ink);font-size:11px;margin-top:3px}.modal-close{position:absolute;right:12px;top:12px;border:0;background:#fff;border-radius:50%;width:30px;height:30px;font-size:18px;z-index:2}.toast{position:fixed;bottom:20px;right:20px;background:#173b2d;color:white;border-radius:10px;padding:13px 17px;font-size:12px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none;z-index:20}.toast.show{opacity:1;transform:translateY(0)}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.delivery{display:none}.content{grid-template-columns:180px 1fr}.hero:after{right:10px}}
+    @media(max-width:650px){.head{padding:14px 16px;gap:12px;flex-wrap:wrap}.logo{font-size:19px}.head-actions{margin-left:auto}.search{order:3;flex-basis:100%;height:40px}.nav{padding:0 16px;overflow:auto;gap:20px;white-space:nowrap}.wrap{padding:17px 15px 40px}.hero{min-height:210px;padding:25px 23px}.hero h1{font-size:29px}.hero-tag{display:none}.catalog-head{align-items:start;gap:12px;flex-direction:column}.sort{width:100%}.content{display:block}.filters{margin-bottom:14px;padding:13px 15px}.filter-title{margin:0}.filter-group,.filter-note{display:none}.filters.expanded .filter-group,.filters.expanded .filter-note{display:block}.filters.expanded .filter-title{margin-bottom:10px}.toolbar{align-items:start;flex-direction:column;gap:10px}.grid{gap:9px}.product-img{height:135px}.product-body{padding:10px}.product-body h3{font-size:11px;min-height:47px}.price{font-size:14px}.add{padding:8px}.modal{grid-template-columns:1fr;max-width:420px;max-height:90vh;overflow:auto}.modal-img{min-height:190px}.modal-copy{padding:20px}.footer-inner{flex-direction:column}.view-info{display:none}}
+    .rating{text-align:center;color:#111;font-size:20px;letter-spacing:4px;margin:0 0 18px}.product-title{text-align:center;color:#52615a;font-size:18px!important;line-height:1.25!important;margin:0 0 17px!important}.detail-price{text-align:center;font-size:29px;font-weight:800;letter-spacing:-.04em}.boleto{text-align:center;font-size:15px;margin-top:2px}.quantity{width:120px;height:44px;border:1px solid #d5dce0;border-radius:8px;margin:24px auto 14px;display:flex;justify-content:space-around;align-items:center;color:#626e75}.quantity button{border:0;background:transparent;color:#91a2ab;font-size:23px;padding:0 8px}.whatsapp{height:42px;border:1px solid #00c853;border-radius:5px;color:#00bd4c;display:flex;align-items:center;justify-content:center;gap:7px;font-size:14px;margin-bottom:15px}.whatsapp:hover{background:#edfff4}.modal-copy .modal-specs{margin-top:12px}
+  </style>
+  <style>
+    .filters .filter-title{border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:2px}.filters .filter-group{padding:17px 0}.filters .filter-group h3{font-size:14px;margin-bottom:14px}.filters .filter-group h3 .clear{float:right;border:1px solid #8daaa2;border-radius:5px;padding:6px 10px;margin-top:-7px;color:#176a62}.filters .check{font-size:14px;color:#26332e}.filters .check input{width:19px;height:19px;accent-color:#00584f}.price-filter{padding-top:18px!important}.range-control{height:25px;position:relative;margin:6px 3px 5px}.range-track{position:absolute;height:4px;left:0;right:0;top:11px;background:#d7e1dd;border-radius:4px}.range-track span{position:absolute;height:100%;background:#00594f;left:0;right:0;border-radius:4px}.range-control input[type=range]{appearance:none;-webkit-appearance:none;position:absolute;inset:0;width:100%;height:25px;margin:0;background:transparent;pointer-events:none}.range-control input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:#00594f;border:0;pointer-events:auto;cursor:ew-resize}.range-control input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#00594f;border:0;pointer-events:auto;cursor:ew-resize}.range-values{display:flex;justify-content:space-between;font-size:14px;color:#26332e}.filters .price-filter h3{margin-bottom:18px}.product-img img,.modal-img img{filter:none!important}
+    .card{border-radius:4px}.product-img{height:300px!important;background:#fff}.product-img img{width:92%;height:92%;object-fit:contain}.card .badge,.card .fav{display:none}.product-body{padding:16px 24px}.product-body .brand,.product-body .specs{display:none}.product-body h3{min-height:0;text-align:center;font-size:16px;line-height:1.4;margin:0 0 15px}.card-rating{text-align:center;color:#777;font-size:24px;letter-spacing:2px;margin:0 0 12px}.offer-pricing{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;margin:0 auto 18px}.offer-caption{font-size:14px;font-weight:400}.offer-price{font-size:34px;line-height:1.1;color:#f4773b;font-weight:750}.offer-installment{font-size:15px}.purchase-row{display:flex;gap:12px;width:100%;margin:0 0 11px}.quantity-input{width:84px;min-width:0;border:0;border-radius:5px;background:#f0f0f0;text-align:center;color:#58636a;font-size:18px}.purchase-row .add{flex:1;background:#008b36;border-radius:5px;font-size:17px;padding:14px 10px}.card-whatsapp{height:36px;border:1px solid #00c853;border-radius:5px;color:#00c853;display:flex;align-items:center;justify-content:center;font-size:14px}.card-whatsapp:hover{background:#edfff4}.card-whatsapp svg{width:16px;height:16px;margin-right:5px;fill:currentColor}
+    @media(max-width:650px){.grid{grid-template-columns:1fr}.card{width:100%;max-width:440px;margin:0 auto}.product-img{height:320px!important}.product-body{padding:18px 26px}.product-body h3{font-size:17px}}
+    .card{border-radius:14px;box-shadow:0 8px 20px #00000018}.product-img{height:330px!important;background:#fff}.product-img img{width:95%;height:95%;object-fit:contain}.product-body{position:relative;padding:12px 10px 78px;min-height:300px;display:flex;flex-direction:column}.product-body .brand,.card .badge,.card .fav{display:none}.product-body .specs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}.product-body .spec{background:#f1f7f5;color:#176a62;border-radius:5px;padding:6px 8px;font-size:11px}.product-body h3{min-height:0;text-align:left;font-size:16px;line-height:1.4;margin:0 0 12px;font-weight:500}.offer-pricing{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;margin:12px 0 auto}.offer-price{font-size:25px;line-height:1.2;color:#007c70;font-weight:750}.offer-installment{font-size:15px;margin-top:auto;padding-top:26px}.price-row{margin-top:0;display:block;flex:1}.details-button{display:block!important;position:absolute;left:10px;bottom:14px;width:calc(100% - 20px);min-height:50px;background:#00796f!important;border:0;border-radius:5px;font-size:23px;font-weight:700;padding:10px;color:#fff}.card-rating,.offer-caption,.purchase-row,.card-whatsapp{display:none!important}
+    @media(max-width:650px){.grid{grid-template-columns:1fr}.card{width:100%;max-width:440px;margin:0 auto}.product-img{height:340px!important}.product-body{min-height:290px;padding:12px 10px 14px}.product-body h3{font-size:17px}}
+    .modal-back{padding:0;overflow:auto}.modal{max-width:none;width:100vw;height:100vh;min-height:100vh;grid-template-columns:minmax(0,1.2fr) minmax(390px,.9fr);grid-template-rows:auto 1fr;border-radius:0;overflow:auto}.detail-site-header{grid-column:1/-1;grid-row:1;position:relative;top:auto;z-index:5;background:#fff;box-shadow:0 3px 7px #0002}.detail-site-header .topline{font-size:12px}.detail-site-header .head{max-width:1280px}.detail-site-header .nav{max-width:1280px}.modal-img{grid-row:2;position:relative;min-height:calc(100vh - 145px);background:#fff;display:flex;align-items:center;justify-content:center;padding:100px 35px 30px}.modal-img img{width:90%;height:90%;max-height:75vh;object-fit:contain}.modal-copy{grid-row:2;padding:45px 46px 32px}.modal-copy .product-title{text-align:left;margin:4px 0 8px!important;color:#37433f;font-size:23px!important;font-weight:700}.modal-copy .rating{display:none}.detail-meta{display:flex;gap:28px;font-size:14px;margin:8px 0 35px}.detail-price{text-align:left;color:#00796f;font-size:52px;font-weight:800;letter-spacing:-.04em}.boleto{text-align:left;margin:8px 0 12px;font-size:16px}.detail-installment{font-size:16px;font-weight:650;margin:14px 0 18px}.payment-link{display:block;color:#263b36;text-decoration:underline;font-weight:650;margin:0 0 20px}.detail-product-note{color:#38423e;font-size:16px;margin:20px 0 36px}.detail-buy,.detail-cart{width:100%;height:60px;border-radius:5px;font-size:22px;font-weight:750}.detail-buy{border:0;background:#00796f;color:#fff}.detail-cart{margin-top:22px;border:1px solid #008577;background:#fff;color:#00796f}.modal-copy .modal-specs{margin-top:24px}.modal-gallery-thumb{position:absolute;z-index:2;left:28px;top:28px;width:106px;height:106px;padding:7px;border:1px solid #555;border-radius:5px;background:white;object-fit:contain}.modal-close{position:absolute;right:12px;top:12px;margin:0;background:#fff;border:1px solid #ddd;z-index:6}
+    @media(max-width:760px){.modal-back{padding:0}.modal{grid-template-columns:1fr;grid-template-rows:auto auto auto;min-height:100vh;max-height:none;height:100vh;width:100%;max-width:none}.detail-site-header{grid-column:1;grid-row:1}.detail-site-header .head{padding:14px 16px;gap:12px;flex-wrap:wrap}.detail-site-header .head-actions{display:none}.detail-site-header .nav{height:38px;padding:0 16px;overflow:auto;white-space:nowrap}.modal-img{grid-row:2;min-height:380px;height:380px;padding:24px 15px 15px}.modal-img img{width:100%;height:310px;max-height:none}.modal-gallery-thumb{width:65px;height:65px;left:14px;top:14px}.modal-copy{grid-row:3;padding:22px}.modal-copy .product-title{font-size:20px!important}.detail-price{font-size:40px}.modal-close{position:absolute;margin:0;right:10px;top:10px}}
+    html{overflow-y:auto}body{overflow:visible}body:has(#modalBack.open){overflow:hidden}.modal-back{overflow-x:hidden;overflow-y:auto}.modal{height:auto;min-height:100vh;overflow:visible}
+  </style>
+</head>
+<body>
+  <div class="topline">CABOS SIL PARA INSTALAÇÕES RESIDENCIAIS E PROFISSIONAIS</div>
+  <header>
+    <div class="head">
+      <a class="logo" href="#catalogo" aria-label="SIL Cabos Brasil — início"><img class="brand-logo" src="logo-sil-cabos-brasil.png" alt="SIL Cabos Brasil"></a>
+      <div class="head-actions"><div class="delivery">Informações de entrega<strong>Consulte disponibilidade</strong></div><button id="cartBtn" class="cart-btn" type="button" aria-label="Abrir sacola de compras"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h2l2.4 12.2a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 1.9-1.5L22 8H5"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span id="cartCount" class="count" aria-live="polite">0</span></button></div>
+    </div>
+    <nav class="nav"><a href="#catalogo">Cabos de energia</a><a href="#catalogo">Fios e cabos</a><a href="#catalogo">Acessórios</a><a href="#catalogo">Marcas</a><a href="#catalogo">Ajuda</a></nav>
+  </header>
+  <main class="wrap">
+    <div class="crumb"><span>Início</span><span>›</span><span>Materiais elétricos</span><span>›</span><span>Fios e cabos</span><span>›</span><b>Cabos de energia</b></div>
+    <section class="promo-carousel" aria-label="Destaques da loja">
+      <a class="promo-slide active" href="#catalogo" aria-label="Ver promoções de cabos SIL"><img src="promocoes-sil-cabos-brasil.png" alt="Promoções SIL Cabos Brasil: cabos de alta qualidade para seus projetos. Compre agora"></a>
+      <a class="promo-slide" href="https://wa.me/5562996239608?text=Ol%C3%A1%21%20Gostaria%20de%20fazer%20um%20or%C3%A7amento%20de%20cabos." target="_blank" rel="noopener" aria-label="Pedir orçamento pelo WhatsApp"><img src="sil-cabos-orcamento-whatsapp.png" alt="Faça seu orçamento de cabos pelo WhatsApp"></a>
+      <div class="promo-dots" role="group" aria-label="Escolher destaque"><button class="active" type="button" aria-label="Mostrar promoções"></button><button type="button" aria-label="Mostrar orçamento pelo WhatsApp"></button></div>
+    </section>
+    <section class="mobile-promo" aria-label="Ofertas SIL"><span>OFERTAS SIL</span><strong>Cabos para sua obra</strong><a href="#catalogo">Ver produtos</a></section>
+    <div class="mobile-benefits" aria-label="Vantagens da loja"><span>Compra segura</span><span>Entrega rápida</span><span>Produtos certificados</span></div>
+    <section id="catalogo">
+      <div class="catalog-head"><div><h2>Cabos de energia</h2><p><b id="resultCount">0 produtos</b> · produtos da linha SIL</p></div><div class="catalog-controls"><button id="mobileFilterToggle" class="mobile-filter-button" type="button" aria-expanded="false">Filtrar</button><select id="sort" class="sort" aria-label="Ordenar produtos"><option value="featured">Ordenar: relevância</option><option value="price-asc">Menor preço</option><option value="price-desc">Maior preço</option><option value="name">Nome A–Z</option></select></div></div>
+      <label class="search catalog-search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="search" placeholder="Busque por bitola, cor ou produto" aria-label="Buscar produtos"><span aria-hidden="true">?</span></label>
+      <div class="content">
+        <aside id="filters" class="filters"><div class="filter-title">Filtrar produtos <button class="clear" id="clear">Limpar</button></div>
+          <div class="filter-group"><h3>Categoria</h3><p class="filter-category">Cabos de energia</p></div>
+          <div class="filter-group price-filter"><h3>Faixas de preço</h3><div class="range-control"><div class="range-track"><span id="priceFill"></span></div><input id="minPrice" type="range" min="26" max="5000" value="26" aria-label="Preço mínimo"><input id="maxPrice" type="range" min="26" max="5000" value="5000" aria-label="Preço máximo"></div><div class="range-values"><span id="minPriceLabel">R$ 26,00</span><span id="maxPriceLabel">R$ 5.000,00</span></div></div>
+          <div class="filter-group"><h3>Bitola</h3><label class="check"><input type="checkbox" name="gauge" value="0,5"> 0,5 mm²</label><label class="check"><input type="checkbox" name="gauge" value="0,75"> 0,75 mm²</label><label class="check"><input type="checkbox" name="gauge" value="1"> 1 mm²</label><label class="check"><input type="checkbox" name="gauge" value="1,5"> 1,5 mm²</label><label class="check"><input type="checkbox" name="gauge" value="2,5"> 2,5 mm²</label><label class="check"><input type="checkbox" name="gauge" value="4"> 4 mm²</label><label class="check"><input type="checkbox" name="gauge" value="6"> 6 mm²</label><label class="check"><input type="checkbox" name="gauge" value="10"> 10 mm²</label><label class="check"><input type="checkbox" name="gauge" value="16"> 16 mm²</label><label class="check"><input type="checkbox" name="gauge" value="25"> 25 mm²</label></div>
+          <div class="filter-group"><h3>Comprimento</h3><label class="check"><input type="checkbox" name="length" value="10"> 10 metros</label><label class="check"><input type="checkbox" name="length" value="15"> 15 metros</label><label class="check"><input type="checkbox" name="length" value="25"> 25 metros</label><label class="check"><input type="checkbox" name="length" value="50"> 50 metros</label><label class="check"><input type="checkbox" name="length" value="100"> 100 metros</label></div>
+          <div class="filter-group"><h3>Cor do cabo</h3><label class="check"><input type="checkbox" name="color" value="Amarelo"> Amarelo</label><label class="check"><input type="checkbox" name="color" value="Azul"> Azul</label><label class="check"><input type="checkbox" name="color" value="Azul Escuro"> Azul escuro</label><label class="check"><input type="checkbox" name="color" value="Branco"> Branco</label><label class="check"><input type="checkbox" name="color" value="Cinza"> Cinza</label><label class="check"><input type="checkbox" name="color" value="Laranja"> Laranja</label><label class="check"><input type="checkbox" name="color" value="Marrom"> Marrom</label><label class="check"><input type="checkbox" name="color" value="Verde"> Verde</label><label class="check"><input type="checkbox" name="color" value="Verde e Amarelo"> Verde e amarelo</label><label class="check"><input type="checkbox" name="color" value="Vermelho"> Vermelho</label><label class="check"><input type="checkbox" name="color" value="Preto"> Preto</label></div>
+          <div class="filter-group"><h3>Marca</h3><label class="check"><input type="checkbox" checked disabled> SIL</label></div><div class="filter-note">Dica: confirme a bitola e a corrente do circuito com um profissional eletricista.</div>
+        </aside>
+        <div><div class="toolbar"><div class="chips"><button class="chip active" data-chip="all">Todos</button><button class="chip" data-chip="0,5">0,5 mm²</button><button class="chip" data-chip="0,75">0,75 mm²</button><button class="chip" data-chip="1">1 mm²</button><button class="chip" data-chip="1,5">1,5 mm²</button><button class="chip" data-chip="2,5">2,5 mm²</button><button class="chip" data-chip="4">4 mm²</button><button class="chip" data-chip="6">6 mm²</button><button class="chip" data-chip="10">10 mm²</button><button class="chip" data-chip="16">16 mm²</button><button class="chip" data-chip="25">25 mm²</button></div><div class="view-info">Exibindo produtos disponíveis</div></div><div id="grid" class="grid"></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-contact-wrap">
+      <section class="footer-brand" aria-label="Sobre a loja">
+        <img src="logo-sil-cabos-brasil.png" alt="SIL Cabos Brasil">
+        <strong>SIL Cabos Brasil</strong>
+        <span>Fábrica Cabos Escritório SIL LTDA</span>
+        <p>CNPJ: 70.440.529/0001-01</p>
+      </section>
+      <section class="footer-column">
+        <h2>Central de Atendimento</h2>
+        <a href="https://wa.me/5562996239608" target="_blank" rel="noopener">WhatsApp: (62) 99623-9608</a>
+        <a href="mailto:fabricacabosescritoriosil@gmail.com">fabricacabosescritoriosil@gmail.com</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Area+Rural+211%2C+Area+Rural%2C+Turvo%2C+PR%2C+85154-890" target="_blank" rel="noopener">Área Rural, 211 · Turvo – PR · CEP 85154-890</a>
+      </section>
+      <nav class="footer-column" aria-label="Informações para clientes">
+        <h2>Cliente</h2>
+        <a href="politicas.html#como-comprar">Como comprar</a>
+        <a href="politicas.html#entrega-frete">Frete e entrega</a>
+        <a href="politicas.html#pagamento">Formas de pagamento</a>
+        <a href="politicas.html#trocas-devolucoes">Trocas e devoluções</a>
+        <a href="politicas.html#privacidade">Privacidade</a>
+      </nav>
+    </div>
+    <div class="footer-bottom"><span>© SIL Cabos Brasil · Fábrica Cabos Escritório SIL LTDA</span><span>CNPJ 70.440.529/0001-01 · Turvo – PR</span></div>
+  </footer>
+  <div id="modalBack" class="modal-back" role="dialog" aria-modal="true"><div class="modal"><button id="closeModal" class="modal-close" aria-label="Fechar">×</button><div class="modal-img"><img id="modalImg" alt=""></div><div id="modalCopy" class="modal-copy"></div></div></div><div id="toast" class="toast"></div>
+  <button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Voltar ao topo">? <span>Topo</span></button>
+  <a class="whatsapp-float" href="https://wa.me/5562996239608?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20os%20produtos%20da%20loja." target="_blank" rel="noopener" aria-label="Fale com a loja pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.02 3 3.31 8.7 3.31 15.72c0 2.24.59 4.43 1.71 6.37L3.2 28.8l6.86-1.8a12.7 12.7 0 0 0 5.97 1.52h.01c7.01 0 12.72-5.7 12.72-12.72A12.63 12.63 0 0 0 25.03 6.8 12.63 12.63 0 0 0 16.04 3Zm0 22.99h-.01a10.56 10.56 0 0 1-5.39-1.48l-.39-.23-4.07 1.07 1.09-3.97-.25-.41a10.55 10.55 0 0 1-1.62-5.65c0-5.87 4.78-10.64 10.65-10.64 2.84 0 5.51 1.1 7.52 3.12a10.57 10.57 0 0 1 3.11 7.53c0 5.87-4.78 10.66-10.64 10.66Zm5.84-7.98c-.32-.16-1.9-.94-2.19-1.05-.3-.11-.51-.16-.72.16-.21.32-.83 1.05-1.02 1.27-.19.21-.37.24-.69.08-.32-.16-1.36-.5-2.6-1.59-.96-.85-1.61-1.9-1.8-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.22.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.67s1.15 3.1 1.31 3.31c.16.21 2.26 3.45 5.47 4.83.76.33 1.35.53 1.81.68.76.24 1.45.21 2 .13.61-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg>
+  </a>
+  <script src="copafer-catalog.js"></script>
+  <script src="catalog.js"></script>
+  <script>
+    const palette={Azul:'#2476d2',Vermelho:'#d8443c',Branco:'#e9e8df',Verde:'#3c9a61',Preto:'#353b3a',Amarelo:'#e7bb35',Cinza:'#858c8a'};
+    const baseImage='https://carajas.vtexassets.com/arquivos/ids/26691229-116-116/carjas-s3-ecommerce-carajasonline-789003359956_1.jpg?v=638719042029070000&width=320&height=320&aspect=true';
+    const known=[
+      ['1,5',100,'Azul',164.90],['1,5',100,'Vermelho',164.90],['1,5',100,'Branco',164.90],['1,5',100,'Preto',164.90],
+      ['2,5',50,'Azul',137.90],['2,5',100,'Vermelho',249.90],['2,5',100,'Preto',249.90],
+      ['4',50,'Vermelho',229.90],['4',50,'Verde',229.90],['4',100,'Branco',437.90]
+    ];
+    const products=known.map(([gauge,length,color,price],i)=>({id:i+1,gauge,length,color,price,brand:'SIL',voltage:'750V',title:`Cabo Flexível ${gauge}MM ${length} Metros ${color} SIL Fios`,image:baseImage,code:`SIL-${gauge.replace(',','')}-${length}-${color.toUpperCase()}`}));
+    products.splice(0,products.length,...window.productCatalog);
+    const grid=document.querySelector('#grid'),search=document.querySelector('#search'),sort=document.querySelector('#sort');let chip='all',cart=0;
+    const money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+    function selected(name){return [...document.querySelectorAll(`input[name="${name}"]:checked`)].map(x=>x.value)}
+    function render(){let list=products.filter(p=>{const q=search.value.trim().toLocaleLowerCase('pt-BR');return(!q||`${p.title} ${p.brand}`.toLocaleLowerCase('pt-BR').includes(q))&&(!chip||chip==='all'||p.gauge===chip)&&(!selected('gauge').length||selected('gauge').includes(p.gauge))&&(!selected('length').length||selected('length').includes(String(p.length)))&&(!selected('color').length||selected('color').includes(p.color))});if(sort.value==='price-asc')list.sort((a,b)=>a.price-b.price);if(sort.value==='price-desc')list.sort((a,b)=>b.price-a.price);if(sort.value==='name')list.sort((a,b)=>a.title.localeCompare(b.title,'pt-BR'));document.querySelector('#resultCount').textContent=`${list.length} produtos`;grid.innerHTML=list.length?list.map((p,i)=>`<article class="card"><div class="product-img"><span class="badge">SIL ORIGINAL</span><button class="fav" aria-label="Favoritar">?</button><img src="${p.image}" alt="${p.title}" loading="lazy"><div class="product-hover-actions"><button type="button" class="hover-action hover-details" data-details="${p.id}">VER DETALHES</button><button type="button" class="hover-action hover-add" data-add-cart="${p.id}">ADICIONAR AO CARRINHO</button></div></div><div class="product-body"><div class="brand">SIL · Cabo flexível</div><h3>${p.title}</h3><div class="specs"><span class="spec">${p.gauge} mm²</span><span class="spec">${p.length} m</span><span class="spec">${p.voltage}</span><span class="spec">${p.color}</span></div><div class="price-row"><div class="price">${money(p.price)}<small><br>à vista no boleto</small></div><button class="add" data-buy="${p.id}">WhatsApp</button></div></div></article>`).join(''):'<div class="empty">Nenhum cabo encontrado. Ajuste os filtros ou tente outra busca.</div>';grid.querySelectorAll('.card').forEach((el,i)=>el.addEventListener('click',e=>{if(e.target.closest('button'))return;openProduct(list[i])}));grid.querySelectorAll('[data-details]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const p=list.find(item=>item.id===Number(b.dataset.details));if(p)openProduct(p)}));grid.querySelectorAll('[data-add-cart]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const p=list.find(item=>item.id===Number(b.dataset.addCart));if(!p)return;cart++;document.querySelector('#cartCount').textContent=cart;toast(`${p.title} adicionado à sacola`)}));grid.querySelectorAll('[data-buy]').forEach(b=>b.addEventListener('click',()=>buyWhatsApp(list.find(p=>p.id===Number(b.dataset.buy)))));grid.querySelectorAll('.fav').forEach(b=>b.addEventListener('click',()=>{b.textContent=b.textContent==='?'?'?':'?';b.style.color=b.textContent==='?'?'#dc5d55':''}))}
+    function hue(c){return 0}
+    function openProduct(p){document.querySelector('#modalImg').src=p.image;document.querySelector('#modalImg').alt=p.title;document.querySelector('#modalImg').style.filter='none';document.querySelector('#modalCopy').innerHTML=`<div class="rating" aria-label="5 estrelas">?????</div><h2 class="product-title">${p.title}</h2><div class="detail-price">${money(p.price)}</div><div class="boleto">à vista <b>no boleto</b></div><div class="quantity"><button id="qtyDown" aria-label="Diminuir">?</button><span id="qtyValue">1</span><button id="qtyUp" aria-label="Aumentar">?</button></div><a class="whatsapp" id="whatsappBuy" target="_blank" rel="noopener"><span>?</span> Compre pelo WhatsApp</a><div class="modal-specs"><div>Bitola<b>${p.gauge} mm²</b></div><div>Comprimento<b>${p.length} metros</b></div><div>Tensão nominal<b>${p.voltage}</b></div><div>Cor<b>${p.color}</b></div><div>Marca<b>SIL</b></div><div>Referência<b>${p.code}</b></div></div>`;document.querySelector('#modalBack').classList.add('open');let quantity=1;const updateLink=()=>{document.querySelector('#qtyValue').textContent=quantity;const message=`Olá! Quero comprar ${quantity} unidade(s) de ${p.title}, por ${money(p.price)} cada. Pode confirmar disponibilidade e entrega?`;document.querySelector('#whatsappBuy').href=`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`};document.querySelector('#qtyDown').onclick=()=>{quantity=Math.max(1,quantity-1);updateLink()};document.querySelector('#qtyUp').onclick=()=>{quantity++;updateLink()};updateLink()}
+    function buyWhatsApp(p){const message=`Olá! Quero comprar 1 unidade de ${p.title}, por ${money(p.price)}. Pode confirmar disponibilidade e entrega?`;window.open(`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`,'_blank','noopener')}
+    function toast(text){const el=document.querySelector('#toast');el.textContent=text;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2100)}
+    search.addEventListener('input',render);sort.addEventListener('change',render);document.querySelectorAll('input[name="gauge"],input[name="length"],input[name="color"]').forEach(x=>x.addEventListener('change',render));document.querySelectorAll('[data-chip]').forEach(b=>b.addEventListener('click',()=>{chip=b.dataset.chip;document.querySelectorAll('[data-chip]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('input[name="gauge"]').forEach(x=>x.checked=false);render()}));document.querySelector('#clear').onclick=()=>{document.querySelectorAll('.filter-group input:not([disabled])').forEach(x=>x.checked=false);search.value='';chip='all';document.querySelectorAll('[data-chip]').forEach(x=>x.classList.toggle('active',x.dataset.chip==='all'));render()};document.querySelector('#filters .filter-title').addEventListener('click',()=>{if(innerWidth<=650)document.querySelector('#filters').classList.toggle('expanded')});document.querySelector('#closeModal').onclick=()=>document.querySelector('#modalBack').classList.remove('open');document.querySelector('#modalBack').onclick=e=>{if(e.target.id==='modalBack')e.currentTarget.classList.remove('open')};document.querySelector('#cartBtn').onclick=()=>toast(cart?`${cart} produto(s) na sacola`:'Sua sacola está vazia');render();
+  </script>
+  <script>
+    (()=>{
+      const minimum=document.querySelector('#minPrice');
+      const maximum=document.querySelector('#maxPrice');
+      const fill=document.querySelector('#priceFill');
+      const format=value=>Number(value).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+      function applyFilters(){
+        if(Number(minimum.value)>=Number(maximum.value)){
+          if(document.activeElement===minimum)maximum.value=Number(minimum.value)+1;
+          else minimum.value=Number(maximum.value)-1;
+        }
+        document.querySelector('#minPriceLabel').textContent=format(minimum.value);
+        document.querySelector('#maxPriceLabel').textContent=format(maximum.value);
+      const left=(Number(minimum.value)-26)/(5000-26)*100;
+      const right=(Number(maximum.value)-26)/(5000-26)*100;
+        fill.style.left=`${left}%`;fill.style.right=`${100-right}%`;
+        let visible=0;
+        document.querySelectorAll('#grid .card').forEach(card=>{
+          const id=Number(card.querySelector('[data-buy]')?.dataset.buy);
+          const product=products.find(item=>item.id===id);
+          const show=Boolean(product)&&product.price>=Number(minimum.value)&&product.price<=Number(maximum.value);
+          card.hidden=!show;if(show)visible++;
+        });
+        const cards=document.querySelectorAll('#grid .card');
+        if(cards.length)document.querySelector('#resultCount').textContent=`${visible} produtos`;
+        let empty=document.querySelector('#grid .price-empty');
+        if(cards.length&&!visible){if(!empty){empty=document.createElement('div');empty.className='empty price-empty';empty.textContent='Nenhum produto nesta faixa. Ajuste os filtros.';document.querySelector('#grid').append(empty)}}else empty?.remove();
+      }
+      minimum.addEventListener('input',applyFilters);maximum.addEventListener('input',applyFilters);
+      document.querySelector('#clear').addEventListener('click',()=>setTimeout(()=>{minimum.value=26;maximum.value=5000;applyFilters()},0));
+      new MutationObserver(applyFilters).observe(document.querySelector('#grid'),{childList:true});
+      applyFilters();
+    })();
+  </script>
+  <script>
+    const openCatalogProduct=window.openProduct;
+    window.openProduct=function(product){
+      openCatalogProduct(product);
+      const description=document.querySelector('#modalCopy p');
+      if(description)description.textContent=product.description;
+    };
+  </script>
+  <script>
+    const formatOfferPrice=value=>Number(value).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+    window.buyWhatsApp=function(product){
+      const card=[...document.querySelectorAll('#grid .card')].find(item=>Number(item.querySelector('[data-buy]')?.dataset.buy)===product.id);
+      const quantity=Math.max(1,Number(card?.querySelector('.quantity-input')?.value)||1);
+      const message=`Olá! Quero comprar ${quantity} unidade(s) de ${product.title}. Pode confirmar o preço e a disponibilidade?`;
+      window.open(`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`,'_blank','noopener');
+    };
+    function enhanceProductCards(){
+      document.querySelectorAll('#grid .card:not([data-enhanced])').forEach(card=>{
+        const buy=card.querySelector('[data-buy]');
+        const product=window.productCatalog.find(item=>item.id===Number(buy?.dataset.buy));
+        if(!product)return;
+        card.dataset.enhanced='true';
+        const title=card.querySelector('h3');
+          title.textContent=`Cabo Flexsil ${product.gauge} mm²`;
+        const stars=document.createElement('div');stars.className='card-rating';stars.textContent='?????';
+        title.after(stars);
+        const price=card.querySelector('.price');
+        price.className='offer-pricing';
+        price.innerHTML=`<span class="offer-caption">ì Vista com 5% Off</span><strong class="offer-price">${formatOfferPrice(product.price*.95)}</strong><span class="offer-installment">ou 12x de <b>${formatOfferPrice(product.price/12)}</b></span>`;
+        const row=card.querySelector('.price-row');
+        const quantity=document.createElement('input');quantity.type='number';quantity.min='1';quantity.value='1';quantity.className='quantity-input';quantity.setAttribute('aria-label','Quantidade');
+        const purchaseRow=document.createElement('div');purchaseRow.className='purchase-row';purchaseRow.append(quantity,buy);buy.textContent='Comprar';
+        row.append(purchaseRow);
+        const whatsapp=document.createElement('a');whatsapp.className='card-whatsapp';whatsapp.target='_blank';whatsapp.rel='noopener';
+        whatsapp.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L0 24l6.4-1.7a11.8 11.8 0 0 0 5.7 1.5h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.2-3.5-8.5ZM12.1 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.3c0-5.4 4.5-9.9 10-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.5-4.5 10-9.9 10Zm5.5-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4Z"/></svg>Compre pelo WhatsApp';
+        const updateWhatsApp=()=>{const count=Math.max(1,Number(quantity.value)||1);const message=`Olá! Quero comprar ${count} unidade(s) de ${product.title}. Pode confirmar o preço e a disponibilidade?`;whatsapp.href=`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`};
+        quantity.addEventListener('input',updateWhatsApp);quantity.addEventListener('click',event=>event.stopPropagation());whatsapp.addEventListener('click',event=>event.stopPropagation());updateWhatsApp();row.after(whatsapp);
+      });
+    }
+    new MutationObserver(enhanceProductCards).observe(document.querySelector('#grid'),{childList:true});
+    enhanceProductCards();
+  </script>
+  <script>
+    (()=>{
+      const format=value=>Number(value).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+      const grid=document.querySelector('#grid');
+      function styleCards(){
+        grid.querySelectorAll('.card:not([data-reference-style])').forEach(card=>{
+          const button=card.querySelector('[data-buy]');
+          const product=window.productCatalog.find(item=>item.id===Number(button?.dataset.buy));
+          if(!product)return;
+          card.dataset.referenceStyle='true';
+          card.querySelector('.card-rating')?.remove();
+          const purchaseRow=card.querySelector('.purchase-row');
+          if(purchaseRow&&button)purchaseRow.replaceWith(button);
+          card.querySelector('.card-whatsapp')?.remove();
+          const price=card.querySelector('.offer-pricing');
+          const colorValues={'Preto':'#292d2b','Azul':'#2476d2','Azul Escuro':'#164a91','Branco':'#f7f7f4','Cinza':'#858c8a','Laranja':'#ef761e','Marrom':'#795548','Verde':'#3c9a61','Verde e Amarelo':'linear-gradient(135deg,#3c9a61 0 50%,#f4d324 50% 100%)','Vermelho':'#d8443c','Amarelo':'#e7bb35'};
+          const colorStyle=colorValues[product.color]||'#89948d';
+          card.querySelector('.specs').innerHTML=`<span class="spec">${product.gauge} mm²</span><span class="spec">${product.length} m</span><span class="spec">${product.voltage}</span><span class="spec spec-color" role="img" aria-label="Cor: ${product.color}" title="${product.color}" style="background:${colorStyle}"></span>`;
+          price.innerHTML=`<span class="offer-code">Cód. ${product.code}</span><strong class="offer-price" style="display:inline-flex;width:max-content;max-width:100%;padding:5px 10px;border-radius:18px;background:#ffeb00;color:#ed171d">${format(product.price)}</strong><span class="offer-installment">à vista no Pix ou boleto</span>`;
+          button.textContent='Adicionar à sacola';
+          button.classList.add('details-button');
+        });
+      }
+      grid.addEventListener('click',event=>{
+        const button=event.target.closest('[data-buy]');
+        if(!button)return;
+        event.preventDefault();event.stopImmediatePropagation();
+        const product=window.productCatalog.find(item=>item.id===Number(button.dataset.buy));
+        if(product)window.openProduct(product);
+      },true);
+      new MutationObserver(styleCards).observe(grid,{childList:true});
+      styleCards();
+    })();
+  </script>
+  <script>
+    (()=>{
+      const previousOpen=window.openProduct;
+      window.openProduct=function(product){
+        previousOpen(product);
+        const modal=document.querySelector('.modal');
+        modal.querySelector('.detail-site-header')?.remove();
+        const siteHeader=document.createElement('div');siteHeader.className='detail-site-header';
+        const topNotice=document.querySelector('.topline').cloneNode(true);
+        const head=document.querySelector('.head').cloneNode(true);
+        const navigation=document.querySelector('.nav').cloneNode(true);
+        siteHeader.append(topNotice,head,navigation);
+        siteHeader.querySelectorAll('[id]').forEach(element=>element.removeAttribute('id'));
+        modal.prepend(siteHeader);
+        const backButton=document.createElement('button');backButton.type='button';backButton.className='back-to-store';backButton.textContent='? Voltar ao início da loja';backButton.addEventListener('click',()=>{const backdrop=document.querySelector('#modalBack');backdrop.classList.remove('open');backdrop.scrollTop=0;requestAnimationFrame(()=>{window.scrollTo({top:0,left:0,behavior:'auto'});document.documentElement.scrollTop=0;document.body.scrollTop=0;requestAnimationFrame(()=>window.scrollTo({top:0,left:0,behavior:'smooth'}))})});siteHeader.append(backButton);
+        siteHeader.querySelector('.logo')?.addEventListener('click',event=>{event.preventDefault();document.querySelector('#modalBack').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'})});
+        const searchInput=siteHeader.querySelector('input');
+        searchInput?.addEventListener('input',()=>{document.querySelector('#search').value=searchInput.value;document.querySelector('#search').dispatchEvent(new Event('input'))});
+        siteHeader.querySelector('.cart-btn')?.addEventListener('click',()=>document.querySelector('#cartBtn').click());
+        const copy=document.querySelector('#modalCopy');
+        copy.innerHTML=`<h2 class="product-title">${product.title}</h2><div class="detail-meta"><span>Cód: <b>${product.code}</b></span><span>Marca: <b>${product.brand||'SIL'}</b></span></div><div class="detail-price">${money(product.price)}</div><div class="detail-installment">à vista no Pix ou no boleto</div><a class="payment-link" href="politicas.html#pagamento">Ver formas de pagamento</a><div class="detail-product-note">Produto da linha SIL · Cabos de energia</div><button class="detail-buy" type="button">Comprar</button><button class="detail-cart" type="button">+ &nbsp;Adicionar ao carrinho</button><div class="modal-specs"><div>Bitola<b>${product.gauge} mm²</b></div><div>Comprimento<b>${product.length} metros</b></div><div>Tensão nominal<b>${product.voltage}</b></div><div>Cor<b>${product.color}</b></div></div>`;
+        copy.querySelector('.detail-buy').onclick=()=>{const message=`Olá! Quero comprar 1 unidade de ${product.title}, por ${money(product.price)}. Pode confirmar disponibilidade e entrega?`;window.open(`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`,'_blank','noopener')};
+        copy.querySelector('.detail-cart').onclick=()=>{cart++;document.querySelector('#cartCount').textContent=cart;toast(`${product.title} adicionado à sacola`)};
+      };
+    })();
+  </script>
+  <style>
+    .detail-site-header .topline,.detail-site-header .head{display:none}
+    .detail-site-header{grid-row:1}
+    .modal{grid-template-rows:auto 1fr}
+    .modal-img{grid-row:2;min-height:calc(100vh - 43px);padding:40px 35px}
+    .modal-copy{grid-row:2;padding:38px 46px}
+    .detail-meta{margin:8px 0 28px}
+    .detail-price{font-size:34px;color:#2564c8}
+    .pix-label{font-weight:700;margin:2px 0 22px}
+    .detail-buy,.detail-cart{height:50px;font-size:18px}
+    .detail-buy{background:#211cff}
+    .detail-cart{border-color:#211cff;color:#211cff;margin-top:14px}
+    .freight-title{font-size:14px;margin:18px 0 7px}
+    .freight-row{display:flex;height:40px}
+    .freight-cep{border:1px solid #b8c0c4;border-radius:5px 0 0 5px;padding:0 12px;flex:1;min-width:0}
+    .freight-search{width:42px;background:#211cff;color:white;border:0;border-radius:0 5px 5px 0;font-size:26px}
+    .modal-copy .modal-specs{margin-top:20px}
+    @media(max-width:760px){.detail-site-header .nav{height:43px}.modal-img{min-height:300px;height:300px;padding:24px}.modal-img img{height:250px}.modal-copy{padding:22px}.detail-price{font-size:34px}}
+  </style>
+  <script>
+    (()=>{
+      const originalOpen=window.openProduct;
+      window.openProduct=function(product){
+        originalOpen(product);
+        const copy=document.querySelector('#modalCopy');
+        const isInova=product.code.startsWith('2525');
+        const pixPrice=isInova?product.price*.95:product.price;
+        copy.innerHTML=`<h2 id="detailTitle" class="product-title">${product.title}</h2><div class="detail-meta"><span>Cód.: <b>${product.code}</b></span></div><div class="detail-price">${money(pixPrice)}</div><div class="pix-label">à vista no Pix ou no boleto</div><button class="detail-buy" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3 .3 11.8c0 2.1.6 4.2 1.6 6L0 24l6.4-1.7a11.8 11.8 0 0 0 5.7 1.5h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.2-3.5-8.5ZM12.1 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.3c0-5.4 4.5-9.9 10-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.5-4.5 10-9.9 10Zm5.5-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4Z"/></svg>Compre pelo WhatsApp</button><button class="detail-cart" type="button">+ &nbsp;Adicionar ao carrinho</button><div class="freight-title">Frete e prazo</div><div class="freight-row"><input class="freight-cep" inputmode="numeric" maxlength="9" placeholder="00000-000" aria-label="CEP"><button type="button" class="freight-search" aria-label="Consultar CEP">?</button></div><div class="modal-specs"><div>Bitola<b>${product.gauge} mm²</b></div><div>Comprimento<b>${product.length} metros</b></div><div>Tensão nominal<b>${product.voltage}</b></div><div>Cor<b>${product.color}</b></div><div>Marca<b>${product.brand||'SIL'}</b></div></div>`;
+        document.querySelector('#modalBack').setAttribute('aria-labelledby','detailTitle');
+        copy.querySelector('.detail-buy').onclick=()=>{const message=`Olá! Quero comprar 1 unidade de ${product.title}, por ${money(product.price)}. Pode confirmar disponibilidade e entrega?`;window.open(`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`,'_blank','noopener')};
+        copy.querySelector('.detail-cart').onclick=()=>{cart++;document.querySelector('#cartCount').textContent=cart;toast(`${product.title} adicionado à sacola`)};
+        document.querySelector('#modalImg').src=product.image;
+        document.querySelector('#modalImg').alt=product.title;
+        copy.querySelector('.freight-search').onclick=()=>{const cep=copy.querySelector('.freight-cep').value.replace(/\D/g,'');if(cep.length!==8){toast('Digite um CEP válido com 8 números.');return}const message=`Olá! Gostaria de consultar o frete para o CEP ${cep} do produto ${product.title}.`;window.open(`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`,'_blank','noopener')};
+      };
+      document.addEventListener('keydown',event=>{if(event.key==='Escape')document.querySelector('#modalBack').classList.remove('open')});
+    })();
+  </script>
+  <style>
+    .brand-logo{display:block;width:118px;height:48px;object-fit:contain}
+    .search svg{width:18px;height:18px;flex:0 0 18px;fill:none;stroke:#758179;stroke-width:1.8;stroke-linecap:round}
+    .filter-category{margin:0;color:#26332e;font-size:14px}
+    .search input{min-width:0}
+    .nav a,.chip,.clear,.cart-btn,.add,.details-button,.detail-buy,.detail-cart,.product-tab-button{transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+    .cart-btn:hover,.details-button:hover,.detail-buy:hover{filter:brightness(.94)}
+    .chip:hover{border-color:var(--green);color:var(--green)}
+    .product-tab-button:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9ec9ff;outline-offset:2px}
+    .modal{grid-template-rows:auto minmax(520px,1fr) auto}
+    .product-tabs{grid-column:1/-1;grid-row:3;margin:28px 3.5% 36px;background:#fff;border:1px solid #d4d4d4;border-radius:10px;min-height:360px;padding:18px 14px 28px;color:#44515c}
+    .product-tab-buttons{display:flex;justify-content:center;gap:28px;margin:0 0 30px}
+    .product-tab-button{border:0;background:transparent;color:#52616b;padding:8px 2px;font-size:15px}
+    .product-tab-button.active{color:#211cff;text-decoration:underline;font-weight:700}
+    .product-tab-panel[hidden]{display:none}
+    .description-brand-logo{display:block;width:150px;height:90px;object-fit:contain;margin:40px auto 55px}
+    .product-description{font-size:13px;line-height:1.65;color:#52616b}
+    .product-description p{margin:10px 0}
+    .characteristics-table{border-collapse:collapse;width:min(800px,100%);font-size:12px;color:#52616b}
+    .characteristics-table th,.characteristics-table td{text-align:left;padding:5px 9px}
+    .characteristics-table th{background:#e9e9e9}
+    .characteristics-table tr:nth-child(even) td{background:#f0f0f0}
+    .review-title{font-size:13px;margin:20px 0}
+    .review-form{max-width:800px;display:grid;gap:12px;font-size:12px}
+    .review-form input,.review-form textarea,.review-form select{width:100%;border:1px solid #d5d9dc;padding:10px;border-radius:3px}
+    .review-form textarea{min-height:95px;resize:vertical}
+    .review-form button{justify-self:start;background:#111;color:white;border:0;padding:12px 18px;font-weight:700}
+    @media(max-width:760px){.brand-logo{width:105px;height:42px}.product-tabs{grid-row:4;margin:18px 12px 28px;padding:14px 10px}.product-tab-buttons{gap:12px;margin-bottom:20px}.product-tab-button{font-size:12px}.description-brand-logo{margin:30px auto 40px}.characteristics-table{font-size:10px}}
+  </style>
+  <script>
+    (()=>{
+      const previousOpen=window.openProduct;
+      window.openProduct=function(product){
+        previousOpen(product);
+        document.querySelector('.product-tabs')?.remove();
+        const details=document.createElement('section');
+        details.className='product-tabs';
+        const rows=[['Produto','Cabo flexível'],['Bitola',`${product.gauge} mm²`],['Comprimento do rolo',`${product.length} m`],['Cor',product.color],['Tensão nominal',product.voltage],['Marca',product.brand||'SIL'],['Código do produto',product.code]];
+        details.innerHTML=`<nav class="product-tab-buttons" aria-label="Informações do produto"><button class="product-tab-button active" data-info-tab="description">DESCRIÇÃO</button><button class="product-tab-button" data-info-tab="characteristics">CARACTERÍSTICAS DO PRODUTO</button><button class="product-tab-button" data-info-tab="reviews">AVALIAÇÕES</button></nav><section class="product-tab-panel" data-info-panel="description"><img class="description-brand-logo" src="https://www.sil.com.br/media/76601/Logo%20SIL%202019.png" alt="SIL Fios e Cabos Elétricos"><div class="product-description"><p><b>Cabo flexível ${product.gauge} mm² ${product.voltage}, cor ${product.color} — rolo de ${product.length} m, marca SIL.</b></p><p>Indicado para instalações elétricas residenciais, comerciais ou industriais. A flexibilidade do cabo ajuda na passagem por eletrodutos e na conexão aos circuitos.</p><p>Confira a bitola, a tensão nominal, a cor e o comprimento do rolo para confirmar se o produto atende ao seu projeto. Consulte a disponibilidade antes da compra.</p></div></section><section class="product-tab-panel" data-info-panel="characteristics" hidden><table class="characteristics-table"><thead><tr><th>Informação</th><th>Detalhes</th></tr></thead><tbody>${rows.map(([label,value])=>`<tr><td><b>${label}</b></td><td>${value}</td></tr>`).join('')}</tbody></table></section><section class="product-tab-panel" data-info-panel="reviews" hidden><p class="review-title">AVALIAÇÕES DOS CLIENTES</p><p>Ainda não há avaliações para este produto.</p><form class="review-form"><b>DEIXE SEU COMENTÁRIO</b><label>Nome*<input required></label><label>E-mail*<input type="email" required></label><label>Cidade<input></label><label>Título*<input required></label><label>Nota*<select required><option value="">Selecione</option><option>5 estrelas</option><option>4 estrelas</option><option>3 estrelas</option><option>2 estrelas</option><option>1 estrela</option></select></label><label>Opinião*<textarea required></textarea></label><button type="submit">ENVIAR AVALIAÇÃO</button></form></section>`;
+        document.querySelector('.modal').append(details);
+      };
+      document.querySelector('#modalBack').addEventListener('click',event=>{
+        const button=event.target.closest('[data-info-tab]');
+        if(!button)return;
+        const root=button.closest('.product-tabs');
+        root.querySelectorAll('[data-info-tab]').forEach(tab=>tab.classList.toggle('active',tab===button));
+        root.querySelectorAll('[data-info-panel]').forEach(panel=>panel.hidden=panel.dataset.infoPanel!==button.dataset.infoTab);
+      });
+      document.querySelector('#modalBack').addEventListener('submit',event=>{if(event.target.matches('.review-form')){event.preventDefault();toast('O envio de avaliações ainda não está disponível.')}});
+    })();
+  </script>
+  <style>
+    .related-products{grid-column:1/-1;grid-row:4;margin:0 3.5% 42px}
+    .related-heading{font-size:18px;font-weight:500;margin:0 0 14px;color:#26332e}
+    .related-heading span{color:#d73737;font-weight:750}
+    .related-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+    .related-card{min-width:0;background:#fff;padding:10px 9px 12px;display:flex;flex-direction:column;border:1px solid #edf0ed;border-radius:5px}
+    .related-card{position:relative}
+    .related-open{position:absolute;inset:0;z-index:1;border:0;border-radius:5px;background:transparent}
+    .related-open:focus-visible{outline:3px solid #2461c7;outline-offset:2px}
+    .related-card img{width:100%;height:116px;object-fit:contain;margin-bottom:8px}
+    .related-name{font-size:12px;line-height:1.35;min-height:34px;color:#27332f}
+    .related-code{font-size:10px;color:#59665f;margin-top:3px}
+    .related-specs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:7px}
+    .related-specs span{border-radius:5px;background:#f1f7f5;color:#176a62;padding:4px 5px;font-size:9px;line-height:1.2;text-align:center}
+    .related-price{width:fit-content;min-width:150px;max-width:100%;margin:18px auto 0;padding:8px 24px;border-radius:30px;background:#ffeb00;text-align:center;color:#ed171d;font-weight:800;font-size:24px;line-height:1.15}
+    .related-payment{font-size:10px;text-align:center;margin:2px 0 12px;color:#3e4943;min-height:27px}
+    .related-actions{position:relative;z-index:2;display:grid;gap:8px;margin-top:auto;padding-top:10px}
+    .related-buy,.related-cart{width:100%;min-height:42px;display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid #0ca619;border-radius:9px;padding:8px 6px;text-align:center;font-size:13px;font-weight:700}
+    .related-buy{background:#0ca619;color:#fff}
+    .related-buy:hover{background:#078b15}
+    .related-buy svg{width:19px;height:19px;fill:currentColor;flex:0 0 auto}
+    .related-cart{background:#fff;color:#0ca619}
+    .related-cart:hover{background:#0ca619;color:#fff}
+    @media(max-width:900px){.related-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:760px){.related-products{grid-row:5;margin:0 12px 28px}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.related-card img{height:105px}.related-heading{font-size:16px}.related-price{min-width:0;padding:7px 12px;font-size:18px}}
+  </style>
+  <script>
+    (()=>{
+      const previousOpen=window.openProduct;
+      window.openProduct=function(product){
+        previousOpen(product);
+        document.querySelector('.related-products')?.remove();
+        const all=window.productCatalog.filter(item=>item.id!==product.id);
+        const related=all.sort((a,b)=>{
+          const score=item=>(item.gauge===product.gauge?2:0)+(item.length===product.length?1:0);
+          return score(b)-score(a);
+        }).slice(0,6);
+        const section=document.createElement('section');
+        section.className='related-products';
+        section.innerHTML=`<h3 class="related-heading">ITENS <span>RELACIONADOS</span></h3><div class="related-grid">${related.map(item=>{
+          const isInova=item.code.startsWith('2525');
+          const shownPrice=isInova?item.price*.95:item.price;
+          const message=`Olá! Quero comprar ${item.title} (cód. ${item.code}). Pode confirmar disponibilidade e entrega?`;
+          return `<article class="related-card"><img src="${item.image}" alt="${item.title}" loading="lazy"><div class="related-name">${item.title}</div><div class="related-specs"><span>${item.gauge} mm²</span><span>${item.length} m</span><span>${item.voltage}</span><span>${item.color}</span></div><div class="related-code">Cód.: ${item.code} · ${item.brand||'SIL'}</div><div class="related-price">${money(shownPrice)}</div><div class="related-payment">à vista no Pix ou no boleto</div><button class="related-open" type="button" data-related-id="${item.id}" aria-label="Ver detalhes de ${item.title}"></button><div class="related-actions"><a class="related-buy" href="https://wa.me/5562996239608?text=${encodeURIComponent(message)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L0 24l6.4-1.7a11.8 11.8 0 0 0 5.7 1.5h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.2-3.5-8.5ZM12.1 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.3c0-5.4 4.5-9.9 10-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.5-4.5 10-9.9 10Zm5.5-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6 0 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4Z"/></svg>Compre pelo WhatsApp</a><button class="related-cart" type="button" data-add-cart="${item.id}">+ &nbsp;Adicionar ao carrinho</button></div></article>`;
+        }).join('')}</div>`;
+        section.addEventListener('click',event=>{
+          const detailsButton=event.target.closest('[data-related-id]');
+          if(!detailsButton)return;
+          const selectedProduct=window.productCatalog.find(item=>item.id===Number(detailsButton.dataset.relatedId));
+          if(selectedProduct)window.openProduct(selectedProduct);
+        });
+        document.querySelector('.modal').append(section);
+      };
+    })();
+  </script>
+  <style>
+    /* Product details use one scroll container so the page cannot get trapped. */
+    html:has(#modalBack.open),body:has(#modalBack.open){overflow:hidden}
+    .modal-back{display:none;position:fixed;inset:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;align-items:flex-start;justify-content:center;padding:0}
+    .modal-back.open{display:block}
+    .modal{height:auto;min-height:100vh;max-height:none;overflow:visible;margin:0 auto}
+    .detail-site-header{position:sticky;top:0;z-index:30;background:#fff}
+    .detail-site-header .nav{padding-right:250px}
+    .back-to-store{position:absolute;right:64px;top:7px;z-index:35;border:1px solid #d5d9dc;border-radius:7px;background:#fff;color:#174fae;padding:8px 12px;font-size:13px;font-weight:700}
+    .modal-close{position:fixed;right:14px;top:8px;z-index:40;width:36px;height:36px;border:1px solid #d5d9dc;box-shadow:0 2px 8px #0002}
+    .scroll-top{display:none;position:fixed;right:24px;bottom:22px;z-index:60;border:0;border-radius:24px;background:#201cff;color:white;padding:12px 17px;font-size:18px;font-weight:800;box-shadow:0 3px 12px #0003}
+    .scroll-top span{font-size:13px;margin-left:5px}
+    .scroll-top.visible{display:inline-flex;align-items:center}
+    .head-actions{margin-left:auto}
+    .sticky-product-choice{position:fixed;left:50%;right:auto;bottom:52px;z-index:90;width:min(1200px,calc(100vw - 90px));display:grid;grid-template-columns:88px minmax(220px,1fr) minmax(160px,auto) 225px;align-items:center;gap:18px;padding:16px 18px;background:#fff;border:1px solid #d8ddda;border-radius:16px;box-shadow:0 8px 28px #15231b25;transform:translate(-50%,110%);visibility:hidden;transition:transform .22s ease,visibility .22s}
+    .sticky-product-choice.visible{transform:translate(-50%,0);visibility:visible}
+    body:has(.sticky-product-choice.visible) .scroll-top.visible{left:24px;right:auto;bottom:26px}
+    .sticky-product-choice img{width:72px;height:64px;object-fit:contain}
+    .sticky-product-name{font-size:18px;font-weight:700;line-height:1.3;color:#252a27}
+    .sticky-product-code{font-size:12px;color:#68746c;margin-top:4px}
+    .sticky-product-price{text-align:center}
+    .sticky-product-price strong{display:inline-block;padding:8px 20px;border-radius:28px;background:#ffeb00;color:#ed171d;font-size:27px;white-space:nowrap}
+    .sticky-product-price span{display:none}
+    .sticky-product-buy{height:62px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#10a91d;color:#fff;font-size:23px;font-weight:700;text-transform:uppercase}
+    .sticky-product-buy:hover{background:#0b9217}
+    .catalog-search{width:100%;height:56px;margin:0 0 22px;border-radius:16px;background:#f7f9f7}
+    .catalog-search:focus-within{border-color:#176a4a;box-shadow:0 0 0 3px #176a4a1a}
+    .catalog-search input{font-size:16px}
+    .product-img img,.modal-img img,.related-card img{filter:none!important;mix-blend-mode:normal!important;object-fit:contain}
+    .product-img img{max-width:300px;max-height:300px}
+    .modal-img{width:100%;max-width:650px;min-height:0;height:auto;aspect-ratio:1;border:1px solid #686868;border-radius:6px;margin:auto;padding:28px;overflow:hidden}
+    .modal-img img{width:100%;height:100%;max-width:520px;max-height:520px}
+    .related-card img{max-width:300px;max-height:116px}
+    @media(max-width:760px){
+      .detail-site-header .nav{padding:0 16px;padding-right:190px}
+      .back-to-store{right:52px;top:5px;padding:7px 8px;font-size:11px}
+      .modal-close{right:8px;top:4px;width:32px;height:32px}
+      .scroll-top{right:14px;bottom:14px;padding:10px 13px}
+      .modal-img{width:min(calc(100% - 24px),560px);max-width:560px;min-height:0;height:auto;aspect-ratio:1;margin:18px auto;padding:20px}
+      .modal-img img{max-width:100%;max-height:100%;height:100%}
+      .sticky-product-choice{left:50%;right:auto;bottom:12px;width:calc(100vw - 24px);grid-template-columns:52px minmax(0,1fr) auto;gap:9px;padding:9px 12px;transform:translate(-50%,110%)}
+      .sticky-product-choice.visible{transform:translate(-50%,0)}
+      .sticky-product-choice img{width:50px;height:48px}
+      .sticky-product-name{font-size:12px;line-height:1.25}
+      .sticky-product-code{font-size:10px}
+      .sticky-product-price{text-align:right}
+      .sticky-product-price strong{padding:6px 11px;font-size:16px}
+      .sticky-product-buy{grid-column:1/-1;height:42px;font-size:16px}
+      body:has(.sticky-product-choice.visible) .scroll-top.visible{bottom:112px}
+    }
+  </style>
+  <script>
+    (()=>{
+      const backdrop=document.querySelector('#modalBack');
+      const topButton=document.querySelector('#scrollTopBtn');
+      const selectionBar=document.createElement('aside');
+      selectionBar.className='sticky-product-choice';
+      selectionBar.setAttribute('aria-label','Produto selecionado');
+      selectionBar.innerHTML='<img alt=""><div><div class="sticky-product-name"></div><div class="sticky-product-code"></div></div><div class="sticky-product-price"><strong></strong><span></span></div><a class="sticky-product-buy" target="_blank" rel="noopener">COMPRAR</a>';
+      document.body.append(selectionBar);
+      const updateTopButton=()=>topButton.classList.toggle('visible',backdrop.classList.contains('open')?backdrop.scrollTop>250:window.scrollY>250);
+      window.addEventListener('scroll',updateTopButton,{passive:true});
+      backdrop.addEventListener('scroll',updateTopButton,{passive:true});
+      topButton.addEventListener('click',()=>{
+        if(backdrop.classList.contains('open'))backdrop.scrollTo({top:0,behavior:'smooth'});
+        else window.scrollTo({top:0,behavior:'smooth'});
+      });
+      const previousOpen=window.openProduct;
+      window.openProduct=function(product){
+        const wasOpen=backdrop.classList.contains('open');
+        previousOpen(product);
+        if(!wasOpen)backdrop.scrollTop=0;
+        const message=`Olá! Quero comprar 1 unidade de ${product.title}, por ${money(product.price)}. Pode confirmar disponibilidade e entrega?`;
+        selectionBar.querySelector('img').src=product.image;
+        selectionBar.querySelector('img').alt=product.title;
+        selectionBar.querySelector('.sticky-product-name').textContent=product.title;
+        selectionBar.querySelector('.sticky-product-code').textContent=`Cód.: ${product.code} · ${product.color}`;
+        selectionBar.querySelector('.sticky-product-price strong').textContent=money(product.price);
+        selectionBar.querySelector('.sticky-product-price span').textContent='à vista no boleto';
+        selectionBar.querySelector('.sticky-product-buy').href=`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`;
+        selectionBar.classList.add('visible');
+        updateTopButton();
+      };
+      new MutationObserver(()=>{if(!backdrop.classList.contains('open'))selectionBar.classList.remove('visible')}).observe(backdrop,{attributes:true,attributeFilter:['class']});
+      document.querySelector('#closeModal').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+      document.querySelector('.back-to-store')?.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    })();
+  </script>
+  <style>
+    #scrollTopBtn{display:none!important}
+    .crumb{display:none!important}
+    .nav a:nth-child(n+3){display:none!important}
+    .back-to-store,.modal-close{display:none!important}
+    #modalCopy .detail-price{display:inline-flex;width:max-content;max-width:100%;margin:18px 0 8px;padding:8px 18px;border-radius:20px;background:#ffeb00;color:#ed171d;font-size:38px;line-height:1.2;font-weight:800;letter-spacing:-.04em}
+    #modalCopy .pix-label{width:100%;margin:4px 0 16px;text-align:left;font-size:15px;color:#222}
+    #modalCopy .detail-buy{height:54px;margin:8px 0 0;border:1px solid #0ca619;border-radius:5px;background:#0ca619!important;color:#fff;font-size:20px;font-weight:600;text-transform:none;display:flex;align-items:center;justify-content:center;gap:9px}
+    #modalCopy .detail-buy svg{width:21px;height:21px;fill:currentColor;flex:0 0 auto}
+    #modalCopy .detail-cart{height:62px;margin-top:14px;border:1px solid #0ca619;border-radius:10px;background:#fff!important;color:#0ca619!important;font-size:20px}
+    #modalCopy .detail-cart:hover{background:#0ca619!important;color:#fff!important}
+    .whatsapp-float{position:fixed;right:24px;bottom:22px;z-index:95;width:62px;height:62px;display:grid;place-items:center;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 4px 14px #0003;transition:transform .18s ease,box-shadow .18s ease;animation:whatsapp-attention 1.8s ease-out infinite}
+    .whatsapp-float svg{width:40px;height:40px;fill:currentColor}
+    .whatsapp-float:hover{transform:scale(1.06);box-shadow:0 6px 18px #0004}
+    .whatsapp-float:focus-visible{outline:3px solid #176a4a;outline-offset:4px}
+    @keyframes whatsapp-attention{0%{box-shadow:0 0 0 0 #25d36699,0 4px 14px #0003}70%{box-shadow:0 0 0 13px #25d36600,0 4px 14px #0003}100%{box-shadow:0 0 0 0 #25d36600,0 4px 14px #0003}}
+    @media(prefers-reduced-motion:reduce){.whatsapp-float{animation:none}}
+    body:has(.sticky-product-choice.visible) .whatsapp-float{bottom:164px}
+    @media(max-width:760px){.whatsapp-float{right:16px;bottom:16px;width:56px;height:56px}.whatsapp-float svg{width:36px;height:36px}.sticky-product-choice{bottom:calc(12px + env(safe-area-inset-bottom, 0px))}body:has(.sticky-product-choice.visible) .whatsapp-float{bottom:calc(172px + env(safe-area-inset-bottom, 0px))}}
+    @media(max-width:650px){
+      .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .card{width:auto;max-width:none;margin:0;border:1px solid #dedede;border-radius:12px;box-shadow:none}
+      .product-img{height:155px!important;background:#fff}
+      .product-img img{width:96%;height:96%;opacity:1!important}
+      .product-hover-actions{display:none!important}
+      .product-body{min-height:0;padding:9px 8px 12px}
+      .product-body h3{min-height:36px;margin:0 0 7px;text-align:center;font-size:14px;line-height:1.25;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+      .product-body .specs{display:flex!important;justify-content:center;gap:5px;flex-wrap:wrap;margin:0 0 8px}
+      .product-body .spec{padding:5px 6px;border-radius:6px;font-size:10px;line-height:1.2;white-space:normal;text-align:center}
+      .product-body .price-row{display:block!important;visibility:visible!important;flex:none!important;width:100%;height:auto!important;overflow:visible!important;margin:0;padding:0}
+      .product-body .offer-pricing{display:flex!important;visibility:visible!important;position:static!important;gap:5px;margin:4px auto 0}
+      .offer-code{font-size:12px}
+      .offer-brand{font-size:11px}
+      .offer-pix-price{width:auto;min-width:0;max-width:100%;padding:7px 11px;border-radius:16px}
+      .offer-pricing .offer-price{font-size:20px}
+      .offer-pricing .offer-installment{font-size:12px;line-height:1.25}
+    }
+    .detail-site-header .topline{display:block!important}
+    .detail-site-header .head,.detail-site-header .head-actions{display:flex!important}
+    .detail-site-header{position:sticky;top:0;z-index:30;background:#fff}
+    .product-body .offer-pricing{width:100%;align-items:center;text-align:center;gap:6px;margin:0 auto 14px}
+    .offer-code{font-size:16px;line-height:1.2;color:#68746c}
+    .offer-brand{font-size:14px;color:#68746c}
+    .offer-old-row{min-height:34px;display:flex;justify-content:center;align-items:center;gap:14px;margin:4px 0}
+    .offer-old-row-empty{min-height:14px}
+    .offer-old-row del{color:#858585;font-size:15px}
+    .offer-discount{border-radius:18px;background:#c9f2cf;color:#078c28;padding:6px 12px;font-size:14px;font-weight:800}
+    .offer-pix-price{display:flex;align-items:center;justify-content:center;gap:8px;max-width:100%;margin-inline:auto;padding:9px 15px;border-radius:20px;background:#ffeb00;color:#ed171d}
+    .offer-pricing .offer-price{font-size:28px;line-height:1.1;color:#ed171d;font-weight:800}
+    .offer-pix-price span{font-size:12px;font-weight:800;white-space:nowrap}
+    .offer-pricing .offer-installment{width:100%;text-align:center;font-size:14px;color:#222;margin-top:0;padding-top:0}
+    .product-body .details-button{display:none!important}
+    .product-img{isolation:isolate}
+    .product-img img{transition:opacity .2s ease,transform .3s ease}
+    .product-hover-actions{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:20px;background:rgba(255,255,255,.48);opacity:0;pointer-events:none;transition:opacity .2s ease}
+    .card:hover .product-hover-actions,.card:focus-within .product-hover-actions{opacity:1;pointer-events:auto}
+    .card:hover .product-img img,.card:focus-within .product-img img{opacity:.34}
+    .hover-action{width:min(100%,370px);min-height:50px;padding:12px 16px;border:0;border-radius:11px;color:#fff;font:inherit;font-size:15px;line-height:1.2;font-weight:700;cursor:pointer}
+    .hover-details{background:#202020}
+    .hover-add{background:#0ca619}
+    .hover-action:hover{filter:brightness(.92)}
+    .hover-action:focus-visible{outline:3px solid #215dc5;outline-offset:3px}
+    @media(hover:none){
+      .product-hover-actions{inset:auto 0 10px;gap:8px;padding:10px;background:transparent;opacity:1;pointer-events:auto}
+      .product-img img{opacity:.52}
+      .hover-action{min-height:42px;padding:10px;font-size:12px}
+    }
+    @media(max-width:650px){
+      .product-hover-actions{display:none!important}
+      .product-img img{opacity:1!important}
+      .product-body .offer-pricing{width:100%;gap:5px;margin:4px auto 0}
+      .offer-code{font-size:12px}
+      .offer-brand{font-size:11px}
+      .offer-pix-price{width:100%;min-width:0;padding:7px 5px;border-radius:14px}
+      .offer-pricing .offer-price{font-size:20px}
+      .offer-pricing .offer-installment{font-size:12px;line-height:1.25}
+    }
+  </style>
+  <style>
+    .promo-carousel{position:relative;width:100%;aspect-ratio:2048/750;margin:0 0 28px;border-radius:18px;overflow:hidden;background:#f4f6f1}
+    .promo-slide{position:absolute;inset:0;display:block;opacity:0;visibility:hidden;transition:opacity .55s ease}
+    .promo-slide.active{opacity:1;visibility:visible;z-index:1}
+    .promo-slide img{display:block;width:100%;height:100%;object-fit:cover}
+    .promo-slide:focus-visible{outline:3px solid #176a4a;outline-offset:-4px}
+    .promo-dots{position:absolute;z-index:2;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:8px;padding:6px 9px;border-radius:20px;background:#ffffffbd}
+    .promo-dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:#89948d}
+    .promo-dots button.active{width:22px;border-radius:8px;background:#176a4a}
+    @media(max-width:650px){.promo-carousel{margin-bottom:20px;border-radius:12px}.promo-dots{bottom:6px}.promo-dots button{width:7px;height:7px}.promo-dots button.active{width:18px}}
+    .mobile-promo,.mobile-benefits,.mobile-filter-button{display:none}
+    .product-body .offer-price{display:block;color:#155d3d;font-size:25px;line-height:1.15;font-weight:850}
+    .product-body .offer-code{display:block;color:#7a8580;font-size:11px;line-height:1.2}
+    .product-body .offer-installment{display:block;color:#66736c;font-size:11px;line-height:1.25}
+    .product-img{height:320px!important}
+    .product-body{min-height:0!important;padding-bottom:14px!important}
+    @media(max-width:650px){
+      .promo-carousel{display:block;width:100%;aspect-ratio:1920/704;margin-bottom:12px}
+      .promo-slide img{object-fit:contain}
+      .mobile-promo{display:none}
+      .mobile-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0 0 16px;padding:9px 5px;border:1px solid #e5e9e4;border-radius:9px;background:#fff;text-align:center;color:#24382e;font-size:9px;font-weight:700}
+      .mobile-benefits span+span{border-left:1px solid #dce5df}
+      .catalog-head{gap:10px;align-items:center;flex-direction:row;margin:18px 0 10px}
+      .catalog-head h2{font-size:17px;margin-bottom:3px}
+      .catalog-head p{font-size:10px}
+      .catalog-controls{display:flex;align-items:center;gap:7px;flex:0 0 auto}
+      .mobile-filter-button{display:block;height:39px;padding:0 12px;border:1px solid #176a4a;border-radius:8px;background:#fff;color:#176a4a;font-size:12px;font-weight:750}
+      .catalog-controls .sort{display:block;width:auto;height:39px;max-width:128px;padding:0 8px;border-color:#176a4a;border-radius:8px;font-size:11px}
+      .catalog-search{height:42px;margin-bottom:10px;border-radius:10px}
+      .filters{display:none}
+      .filters.expanded{display:block;margin:0 0 12px;padding:12px;border-radius:10px}
+      .filters.expanded .filter-group{display:block;padding:10px 0}
+      .filters.expanded .filter-note{display:block}
+      .filter-group:has(input[name="gauge"]){overflow:hidden}
+      .filter-group:has(input[name="gauge"]) .check{display:inline-flex;margin:3px 5px 3px 0}
+      .toolbar{margin-bottom:9px}
+      .toolbar .chips{width:100%;max-width:100%;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:none;padding:1px 0 5px}
+      .toolbar .chips::-webkit-scrollbar{display:none}
+      .toolbar .chip{flex:0 0 auto;padding:7px 10px;font-size:11px}
+      .view-info{display:none}
+      .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .card{border-radius:11px;box-shadow:0 2px 9px #17251f12}
+      .product-img{height:160px!important;padding:6px;background:#fff}
+      .product-img img{width:100%;height:100%;max-width:none;max-height:none;padding:0;object-fit:contain;mix-blend-mode:multiply}
+      .card:hover .product-img img{transform:none}
+      .product-body{min-height:0;padding:7px 8px 9px;display:flex;flex-direction:column;gap:5px}
+      .product-body h3{min-height:34px;margin:0;text-align:center;font-size:13px;line-height:1.2;font-weight:750;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+      .product-body .specs{display:flex!important;align-items:center;gap:4px;flex-wrap:wrap;margin:0}
+      .product-body .spec{padding:4px 5px;border-radius:5px;font-size:9px;line-height:1.1}
+      .product-body .spec-color{width:16px;height:16px;min-width:16px;padding:0;border:1px solid #cbd3ce;border-radius:50%;background-clip:padding-box!important}
+      .product-body .price-row{display:flex!important;flex-direction:column;align-items:center;gap:4px;flex:none;width:100%;margin:0;padding:0}
+      .product-body .offer-pricing{display:flex!important;align-items:center;width:100%;gap:3px;margin:0;text-align:center}
+      .product-body .offer-code{font-size:10px}
+      .product-body .price-row .offer-pricing>.offer-price{display:inline-flex!important;width:100%!important;max-width:100%;justify-content:center;padding:6px 5px!important;border-radius:18px;background:#ffeb00!important;color:#ed171d!important;font-size:17px!important;line-height:1.15;font-weight:850}
+      .product-body .offer-installment{font-size:10px}
+      .product-body .details-button{display:block!important;position:static!important;width:100%;min-height:38px;margin:2px 0 0;padding:8px 5px;border:0;border-radius:7px;background:#0ca619!important;color:#fff!important;font-size:11px;font-weight:750;line-height:1.1}
+      .whatsapp-float{right:9px;bottom:9px;width:48px;height:48px}
+      .whatsapp-float svg{width:30px;height:30px}
+      .wrap{padding-bottom:145px}
+    }
+    .footer{padding:38px 24px 0;background:#fff;color:#17251f;border-top:1px solid #e5e9e4}
+    .footer-contact-wrap{max-width:1220px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+    .footer-brand img{display:block;width:150px;height:58px;margin:0 0 12px;object-fit:contain;object-position:left center}
+    .footer-brand strong{display:block;color:#111;font-size:18px;letter-spacing:-.03em}
+    .footer-brand span,.footer-brand p{font-size:13px;color:#4f5b54;line-height:1.6}
+    .footer-brand span{display:block;margin-top:8px}
+    .footer-brand p{margin:5px 0 0}
+    .footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-size:13px;line-height:1.6}
+    .footer-column h2{margin:0 0 5px;color:#111;font-size:16px}
+    .footer-column a{color:#26332e;text-decoration:none;overflow-wrap:anywhere}
+    .footer-column a:hover{color:#176a4a;text-decoration:underline}
+    .footer-bottom{max-width:none;margin:30px -24px 0;padding:14px 24px;background:#f6f7f4;color:#59645d;display:flex;justify-content:space-between;gap:12px;font-size:12px}
+    @media(max-width:900px){.footer-contact-wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}}
+    @media(max-width:650px){.footer-contact-wrap{grid-template-columns:1fr;gap:24px}.footer{padding:28px 20px 0}.footer-bottom{margin:22px -20px 0;padding:14px 20px;flex-direction:column}}
+    /* Keep the product details visible beside the image on desktop. */
+    .modal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-rows:auto auto auto auto!important;align-content:start}
+    .modal-copy{grid-column:2!important;grid-row:2!important;display:block!important;visibility:visible!important;align-self:start;min-width:0}
+    .modal-img{grid-column:1!important;grid-row:2!important;align-self:start;min-height:0!important;height:auto!important;aspect-ratio:1}
+    .product-tabs{grid-column:1/-1!important;grid-row:3!important;min-height:0}
+    .related-products{grid-column:1/-1!important;grid-row:4!important}
+    #modalCopy .modal-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}
+    #modalCopy .modal-specs>div{padding:10px 12px;border-radius:8px;background:#f4f7f5;color:#647168;font-size:12px}
+    #modalCopy .modal-specs b{display:block;margin-top:4px;color:#17251f;font-size:14px}
+    @media(max-width:760px){
+      .modal{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto auto auto auto!important;align-content:start}
+      .modal-img{grid-column:1!important;grid-row:2!important}
+      .modal-copy{grid-column:1!important;grid-row:3!important;padding:18px!important}
+      .product-tabs{grid-column:1!important;grid-row:4!important}
+      .related-products{grid-column:1!important;grid-row:5!important}
+      #modalCopy .modal-specs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+      #modalCopy .modal-specs>div{padding:9px;font-size:11px}
+      #modalCopy .modal-specs b{font-size:13px}
+    }
+    .card:hover .product-img img{transform:none}
+  </style>
+  <style>
+    .cart-backdrop{position:fixed;inset:0;z-index:120;background:#14231d66;opacity:0;visibility:hidden;transition:.2s}
+    .cart-backdrop.open{opacity:1;visibility:visible}
+    .cart-drawer{position:fixed;z-index:121;top:0;right:0;width:min(420px,100vw);height:100dvh;background:#fff;box-shadow:-8px 0 28px #0002;transform:translateX(105%);transition:transform .24s ease;display:flex;flex-direction:column;padding:22px}
+    .cart-drawer.open{transform:translateX(0)}
+    .cart-header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e5e9e4;padding-bottom:14px}
+    .cart-header h2{margin:0;font-size:22px;color:#176a4a}
+    .cart-close{border:0;border-radius:50%;width:38px;height:38px;background:#f1f4f2;color:#24352d;font-size:22px}
+    .cart-items{overflow:auto;flex:1;padding:8px 0}
+    .cart-item{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid #edf0ed}
+    .cart-item img{width:64px;height:64px;object-fit:contain}
+    .cart-item-name{font-size:13px;font-weight:650;line-height:1.35;color:#26332e}
+    .cart-item-price{font-size:13px;font-weight:800;color:#176a4a;margin-top:5px}
+    .cart-quantity{display:flex;align-items:center;gap:8px;margin-top:8px}
+    .cart-quantity button,.cart-remove{border:1px solid #dce3de;background:#fff;color:#176a4a;border-radius:6px;min-width:28px;height:28px}
+    .cart-remove{color:#a33;font-size:11px;padding:0 7px}
+    .cart-empty{margin:auto 0;text-align:center;color:#68746c;font-size:14px}
+    .cart-footer{border-top:1px solid #e5e9e4;padding-top:16px}
+    .cart-total{display:flex;justify-content:space-between;font-size:17px;font-weight:800;margin-bottom:14px}
+    .cart-checkout{width:100%;height:50px;border:0;border-radius:8px;background:#0ca619;color:#fff;font-size:16px;font-weight:750}
+    .cart-checkout:disabled{opacity:.45;cursor:not-allowed}
+    .cart-continue{width:100%;height:44px;margin-top:9px;border:1px solid #176a4a;border-radius:8px;background:#fff;color:#176a4a;font-size:14px;font-weight:700}
+    .cart-continue:hover{background:#eef7f1}
+    .cart-btn{position:relative;width:48px;height:48px;justify-content:center;padding:0;border-radius:8px;background:var(--green)}
+    .cart-btn svg{display:block;width:27px;height:27px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .cart-btn .count{position:absolute;top:-7px;right:-7px;width:auto;min-width:20px;height:20px;padding:0 5px;border:2px solid #fff}
+  </style>
+  <script>
+    (()=>{
+      const slides=[...document.querySelectorAll('.promo-slide')];
+      const dots=[...document.querySelectorAll('.promo-dots button')];
+      if(slides.length<2)return;
+      let active=0;
+      const show=index=>{active=(index+slides.length)%slides.length;slides.forEach((slide,i)=>slide.classList.toggle('active',i===active));dots.forEach((dot,i)=>dot.classList.toggle('active',i===active))};
+      dots.forEach((dot,index)=>dot.addEventListener('click',()=>show(index)));
+      let timer=setInterval(()=>{if(!document.hidden)show(active+1)},6000);
+      document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInterval(timer);else timer=setInterval(()=>show(active+1),6000)});
+    })();
+  </script>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Sacola de compras" aria-hidden="true">
+    <div class="cart-header"><h2>Sua sacola</h2><button class="cart-close" id="cartClose" type="button" aria-label="Fechar sacola">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="cart-total"><span>Total</span><span id="cartTotal">R$ 0,00</span></div><button class="cart-checkout" id="cartCheckout" type="button">Finalizar pelo WhatsApp</button><button class="cart-continue" id="cartContinue" type="button">Continuar comprando</button></div>
+  </aside>
+  <script>
+    (()=>{
+      const catalog=window.productCatalog||[];
+      const drawer=document.querySelector('#cartDrawer');
+      const backdrop=document.querySelector('#cartBackdrop');
+      const list=document.querySelector('#cartItems');
+      const count=document.querySelector('#cartCount');
+      const totalLabel=document.querySelector('#cartTotal');
+      const checkout=document.querySelector('#cartCheckout');
+      const continueShopping=document.querySelector('#cartContinue');
+      const money=value=>Number(value).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+      let items=[];
+      try{items=JSON.parse(localStorage.getItem('sil-store-cart')||'[]')}catch{items=[]}
+      items=Array.isArray(items)?items.filter(row=>catalog.some(product=>product.id===Number(row.id))&&Number(row.qty)>0).map(row=>({id:Number(row.id),qty:Math.floor(Number(row.qty))})):[];
+      const save=()=>localStorage.setItem('sil-store-cart',JSON.stringify(items));
+      const open=()=>{drawer.classList.add('open');backdrop.classList.add('open');drawer.setAttribute('aria-hidden','false')};
+      const close=()=>{drawer.classList.remove('open');backdrop.classList.remove('open');drawer.setAttribute('aria-hidden','true')};
+      function render(){
+        const units=items.reduce((sum,row)=>sum+row.qty,0);
+        count.textContent=units;
+        list.replaceChildren();
+        let total=0;
+        for(const row of items){
+          const product=catalog.find(item=>item.id===row.id);if(!product)continue;
+          total+=product.price*row.qty;
+          const article=document.createElement('article');article.className='cart-item';
+          const img=document.createElement('img');img.src=product.image;img.alt=product.title;
+          const info=document.createElement('div');
+          const name=document.createElement('div');name.className='cart-item-name';name.textContent=product.title;
+          const price=document.createElement('div');price.className='cart-item-price';price.textContent=money(product.price);
+          const controls=document.createElement('div');controls.className='cart-quantity';
+          const minus=document.createElement('button');minus.type='button';minus.textContent='−';minus.setAttribute('aria-label','Diminuir quantidade');
+          const qty=document.createElement('span');qty.textContent=row.qty;
+          const plus=document.createElement('button');plus.type='button';plus.textContent='+';plus.setAttribute('aria-label','Aumentar quantidade');
+          const remove=document.createElement('button');remove.type='button';remove.className='cart-remove';remove.textContent='Remover';
+          minus.onclick=()=>change(row.id,-1);plus.onclick=()=>change(row.id,1);remove.onclick=()=>{items=items.filter(entry=>entry.id!==row.id);save();render()};
+          controls.append(minus,qty,plus,remove);info.append(name,price,controls);article.append(img,info);list.append(article);
+        }
+        if(!items.length){const empty=document.createElement('p');empty.className='cart-empty';empty.textContent='Sua sacola está vazia. Adicione um produto para continuar.';list.append(empty)}
+        totalLabel.textContent=money(total);checkout.disabled=!items.length;
+        save();
+      }
+      function change(id,delta){const row=items.find(entry=>entry.id===id);if(!row)return;row.qty+=delta;if(row.qty<1)items=items.filter(entry=>entry.id!==id);render()}
+      function add(id){const product=catalog.find(item=>item.id===Number(id));if(!product)return;const row=items.find(entry=>entry.id===product.id);if(row)row.qty++;else items.push({id:product.id,qty:1});render();open();}
+      document.addEventListener('click',event=>{
+        const addButton=event.target.closest('[data-add-cart],.detail-cart,.details-button');
+        if(addButton){event.preventDefault();event.stopImmediatePropagation();let id=Number(addButton.dataset.addCart||addButton.dataset.buy);if(!id){const code=document.querySelector('#modalCopy .detail-meta b')?.textContent.trim();id=catalog.find(product=>product.code===code)?.id}add(id);return}
+        if(event.target.closest('#cartBtn')){event.preventDefault();event.stopImmediatePropagation();open();return}
+        if(event.target.closest('#cartClose')||event.target===backdrop){close();return}
+      },true);
+      checkout.addEventListener('click',()=>{if(!items.length)return;const lines=items.map(row=>{const product=catalog.find(item=>item.id===row.id);return `${row.qty}x ${product.title} (${money(product.price)} cada)`});const message=`Olá! Quero finalizar este pedido:\n${lines.join('\n')}\nTotal: ${money(items.reduce((sum,row)=>sum+catalog.find(product=>product.id===row.id).price*row.qty,0))}`;window.open(`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`,'_blank','noopener')});
+      document.querySelector('#mobileFilterToggle')?.addEventListener('click',event=>{const filters=document.querySelector('#filters');const open=filters.classList.toggle('expanded');event.currentTarget.setAttribute('aria-expanded',String(open));event.currentTarget.textContent=open?'Fechar filtros':'Filtrar'});
+      continueShopping.addEventListener('click',close);
+      document.addEventListener('keydown',event=>{if(event.key==='Escape')close()});
+      render();
+    })();
+  </script>
+</body>
+</html>
+
