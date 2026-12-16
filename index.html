@@ -755,6 +755,11 @@
       render();
     })();
   </script>
+  <script>
+    const productCode=new URLSearchParams(window.location.search).get('produto');
+    const linkedProduct=window.productCatalog.find(product=>product.code===productCode);
+    if(linkedProduct)window.openProduct(linkedProduct);
+  </script>
 </body>
 </html>
 
