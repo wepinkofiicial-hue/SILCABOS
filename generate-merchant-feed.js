@@ -50,7 +50,6 @@ const items = products.map(product => {
     throw new Error(`Dados inválidos no produto ${id}.`);
   }
 
-  const price = product.code.startsWith('2525') ? product.price * 0.95 : product.price;
   const link = new URL('/', siteUrl);
   link.searchParams.set('produto', id);
 
@@ -61,7 +60,8 @@ const items = products.map(product => {
     link: link.href,
     image_link: absoluteImageUrl(product.image),
     availability: 'in_stock',
-    price: `${price.toFixed(2)} BRL`,
+    price: `${(product.originalPrice || product.price).toFixed(2)} BRL`,
+    sale_price: `${product.price.toFixed(2)} BRL`,
     condition: 'new',
     brand: product.brand || 'SIL',
     product_type: 'Materiais elétricos > Fios e cabos > Cabos de energia',

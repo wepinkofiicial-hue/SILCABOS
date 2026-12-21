@@ -37,6 +37,8 @@ const localImageAliases = {'26603263':'26603311','26603294':'26603279','26603295
 const localImageIds = new Set(['26603203','26603204','26603207','26603224','26603240','26603241','26603244','26603263','26603277','26603279','26603286','26603289','26603294','26603295','26603297','26603305','26603310','26603311','26705437','26689575','26689578']);
 
 window.productCatalog = catalogRows.map(([title,price,image,sku,url],index)=>{
+  const originalPrice=price;
+  const discountedPrice=Math.round((originalPrice*0.9+Number.EPSILON)*100)/100;
   const gaugeValue=(title.match(/(\d+(?:[,.]\d+)?)\s*mm/i)||[])[1]||'1,5';
   const gauge=String(Number(gaugeValue.replace(',','.'))).replace('.',',');
   const length=Number((title.match(/(\d+)\s*(?:metros|m\b)/i)||[])[1])||100;
@@ -48,7 +50,7 @@ window.productCatalog = catalogRows.map(([title,price,image,sku,url],index)=>{
   const imageId=(image.match(/\/ids\/(\d+)/)||[])[1];
   const localImage=localImageIds.has(imageId)?`./product-images/${localImageAliases[imageId]||imageId}.jpg`:image;
   const voltage=(title.match(/(\d+)\s*(?:V\b|Volts?)/i)||[])[1]||'750';
-  return {id:index+1,title,price,image:localImage,brand:'SIL',voltage:`${voltage}V`,gauge,length,color,code:sku,url,description:gauge==='10'?flexsilDescription:standardDescription};
+  return {id:index+1,title,price:discountedPrice,originalPrice,image:localImage,brand:'SIL',voltage:`${voltage}V`,gauge,length,color,code:sku,url,description:gauge==='10'?flexsilDescription:standardDescription};
 });
 
 
