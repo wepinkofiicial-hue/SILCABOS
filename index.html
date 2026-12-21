@@ -5,6 +5,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f7f4">
+  <script>
+    (()=>{
+      const sessionKey='sil-whatsapp-auto-opened';
+      try{
+        if(sessionStorage.getItem(sessionKey)==='1')return;
+        sessionStorage.setItem(sessionKey,'1');
+      }catch{}
+      const message='Olá! Acabei de entrar no site SIL Cabos Brasil e gostaria de informações sobre os produtos.';
+      window.location.assign(`https://wa.me/5562996239608?text=${encodeURIComponent(message)}`);
+    })();
+  </script>
   <link rel="icon" type="image/png" href="logo-sil-cabos-brasil-optimized.png">
   <link rel="preload" as="image" href="promocoes-sil-cabos-brasil-optimized.jpg" fetchpriority="high">
   <title>SIL Cabos Brasil — Fábrica Cabos Escritório SIL LTDA</title>
